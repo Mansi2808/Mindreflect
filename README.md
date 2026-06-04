@@ -17,7 +17,7 @@ MindReflect investigates how different AI conversational styles impact user enga
 
 ## Key Features
 
-### 🧠 Dual AI Personas
+### Dual AI Personas
 
 **Listener**
 
@@ -29,7 +29,7 @@ MindReflect investigates how different AI conversational styles impact user enga
 * Structured and CBT-inspired
 * Encourages problem-solving and actionable next steps
 
-### 📊 Analytics Dashboard
+### Analytics Dashboard
 
 Built a research dashboard that measures:
 
@@ -39,7 +39,7 @@ Built a research dashboard that measures:
 * Persona fidelity
 * Safety response compliance
 
-### 🔒 Safety-Focused Design
+### Safety-Focused Design
 
 * Crisis-response safeguards
 * Clear AI-not-therapist boundaries
